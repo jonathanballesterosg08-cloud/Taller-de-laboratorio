@@ -13,19 +13,23 @@ body {
     background: linear-gradient(#5b59e0, #16e639);
 }
 .container {
-    border: solid 1px rgb(245, 245, 245);
+    border: solid 1px rgb(247, 239, 239);
 }
 table {
-    color: #fff;
+    color: #111010;
     font-size: 14px;
     table-layout: fixed;
     border-collapse: collapse;
 }
 thead {
-    background: rgb(139, 224, 127);
+    background: rgb(176, 243, 167);
 }
 th {
     padding: 20px 15px ;
     font-weight: 700;
     text-transform: uppercase;
+}
+td {
+    padding: 15px;
+    border-bottom: solid 1px rgba(248, 248, 248, 0.979);
 }

@@ -15,3 +15,9 @@ body {
 .container {
     border: solid 1px rgb(245, 245, 245);
 }
+table {
+    color: #fff;
+    font-size: 14px;
+    table-layout: fixed;
+    border-collapse: collapse;
+}

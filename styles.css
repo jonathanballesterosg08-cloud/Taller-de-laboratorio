@@ -12,3 +12,6 @@ body {
     min-height: 100vh;
     background: linear-gradient(#5b59e0, #16e639);
 }
+.container {
+    border: solid 1px rgb(245, 245, 245);
+}

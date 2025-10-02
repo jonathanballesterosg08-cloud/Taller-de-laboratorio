@@ -21,3 +21,11 @@ table {
     table-layout: fixed;
     border-collapse: collapse;
 }
+thead {
+    background: rgb(139, 224, 127);
+}
+th {
+    padding: 20px 15px ;
+    font-weight: 700;
+    text-transform: uppercase;
+}

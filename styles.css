@@ -13,16 +13,17 @@ body {
     background: linear-gradient(#5b59e0, #16e639);
 }
 .container {
-    border: solid 1px rgb(247, 239, 239);
+    border: solid 1px rgb(248, 248, 247);
 }
 table {
-    color: #111010;
+    color: #fdf5f5;
+    text-align: center;
     font-size: 14px;
     table-layout: fixed;
     border-collapse: collapse;
 }
 thead {
-    background: rgb(176, 243, 167);
+    background: rgb(138, 212, 116);
 }
 th {
     padding: 20px 15px ;
@@ -32,4 +33,10 @@ th {
 td {
     padding: 15px;
     border-bottom: solid 1px rgba(248, 248, 248, 0.979);
+}
+tbody tr {
+    cursor: pointer;
+}
+tbody tr:hover {
+    background: rgba(233, 218, 6, 0.4);
 }
